@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="theme-color" content="#08090d" />
+<meta name="description" content="We design and build digital experiences that move businesses forward." />
+<title>FORMA — Digital Studio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#08090d;--panel:#101219;--panel2:#151821;--text:#f4f5f7;--muted:#969ba8;--line:rgba(255,255,255,.1);--lime:#c7f36b;--purple:#a88cff;--cyan:#79d9e8;--max:1180px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--text);font-family:'DM Sans',sans-serif;overflow-x:hidden}a{color:inherit;text-decoration:none}button{font:inherit}.noise{position:fixed;inset:0;pointer-events:none;z-index:10;opacity:.035;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.6'/%3E%3C/svg%3E")}.wrap{width:min(var(--max),calc(100% - 48px));margin:auto}.nav{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20;background:rgba(8,9,13,.78);backdrop-filter:blur(18px)}.brand{font:800 22px Manrope;letter-spacing:-1.5px;display:flex;align-items:center;gap:10px}.brand-mark{width:27px;height:27px;border-radius:9px;background:var(--lime);display:grid;place-items:center;color:#10120b;font-size:15px}.navlinks{display:flex;gap:34px;color:#b5b8c1;font-size:13px}.navlinks a:hover{color:white}.nav-cta,.btn{border:1px solid var(--line);border-radius:999px;padding:12px 19px;font-size:13px;font-weight:600;display:inline-flex;align-items:center;gap:10px;transition:.25s}.nav-cta:hover,.btn:hover{border-color:var(--lime);transform:translateY(-2px)}.btn-primary{background:var(--lime);color:#11150a;border-color:var(--lime)}.btn-primary:hover{background:#d8ff8b;color:#11150a}.hero{padding:105px 0 82px;position:relative}.hero:before{content:"";position:absolute;width:600px;height:600px;border-radius:50%;background:radial-gradient(circle,rgba(168,140,255,.13),transparent 68%);right:-220px;top:-130px;pointer-events:none}.eyebrow{font:11px 'DM Mono';letter-spacing:2px;text-transform:uppercase;color:var(--lime);display:flex;align-items:center;gap:10px}.eyebrow:before{content:"";width:24px;height:1px;background:var(--lime)}h1,h2,h3,p{margin-top:0}h1{font:600 clamp(54px,8vw,104px)/.99 Manrope;letter-spacing:-.075em;max-width:900px;margin:28px 0 25px}h1 .accent{color:var(--lime)}.hero-copy{font-size:17px;line-height:1.7;color:var(--muted);max-width:510px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}.hero-bottom{display:flex;align-items:center;justify-content:space-between;margin-top:92px;padding-top:22px;border-top:1px solid var(--line);color:#777d89;font:10px 'DM Mono';letter-spacing:1.2px;text-transform:uppercase}.hero-bottom strong{color:#d9dbe0;font-weight:400}.visual{height:430px;border:1px solid var(--line);border-radius:22px;overflow:hidden;position:relative;margin-top:26px;background:#12151c}.visual img{width:100%;height:100%;object-fit:cover;opacity:.62;filter:saturate(.72)}.visual:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,9,13,.7),transparent 70%),linear-gradient(0deg,rgba(8,9,13,.55),transparent 60%)}.visual-label{position:absolute;z-index:1;left:34px;bottom:30px;font:11px 'DM Mono';letter-spacing:1.5px;color:#e5e7eb}.visual-label span{color:var(--lime)}.float-card{position:absolute;z-index:2;right:30px;top:28px;width:205px;padding:18px;border:1px solid rgba(255,255,255,.18);border-radius:14px;background:rgba(15,17,24,.72);backdrop-filter:blur(14px)}.float-card small{font:10px 'DM Mono';color:#a6aab4}.float-card b{display:block;font:600 26px Manrope;margin:8px 0}.float-card em{font-style:normal;color:var(--lime);font-size:11px}.section{padding:110px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:35px;margin-bottom:48px}.section-head h2{font:600 clamp(38px,5vw,60px)/1.05 Manrope;letter-spacing:-.06em;margin:16px 0 0;max-width:650px}.section-head p{max-width:320px;color:var(--muted);font-size:14px;line-height:1.7;margin:0}.services{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.service{padding:28px;border:1px solid var(--line);background:linear-gradient(145deg,#141720,#0d0f15);border-radius:18px;min-height:290px;transition:.3s;position:relative;overflow:hidden}.service:hover{transform:translateY(-6px);border-color:rgba(199,243,107,.45)}.service-no{font:11px 'DM Mono';color:#777d89}.service-icon{width:46px;height:46px;border-radius:13px;display:grid;place-items:center;margin:30px 0 24px;font-size:20px;background:rgba(199,243,107,.1);color:var(--lime)}.service:nth-child(2) .service-icon{background:rgba(168,140,255,.12);color:var(--purple)}.service:nth-child(3) .service-icon{background:rgba(121,217,232,.12);color:var(--cyan)}.service h3{font:600 22px Manrope;letter-spacing:-.7px;margin-bottom:10px}.service p{font-size:13px;line-height:1.7;color:var(--muted);margin:0}.service .arrow{position:absolute;right:27px;top:27px;color:#777d89}.work-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:15px}.work-card{height:360px;border-radius:18px;overflow:hidden;position:relative;border:1px solid var(--line);background:#171a22}.work-card:nth-child(2){height:360px}.work-card img{width:100%;height:100%;object-fit:cover;transition:transform .7s;opacity:.75}.work-card:hover img{transform:scale(1.05)}.work-card:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(7,8,12,.9),transparent 70%)}.work-meta{position:absolute;z-index:1;bottom:25px;left:27px}.work-meta small{font:10px 'DM Mono';letter-spacing:1px;color:var(--lime)}.work-meta h3{font:600 24px Manrope;margin:9px 0 0}.process{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px}.process-intro h2{font:600 54px/1.05 Manrope;letter-spacing:-.06em;margin:17px 0}.process-intro p{color:var(--muted);line-height:1.8;font-size:14px;max-width:330px}.steps{border-top:1px solid var(--line)}.step{display:grid;grid-template-columns:55px 1fr;gap:20px;padding:25px 0;border-bottom:1px solid var(--line)}.step-no{font:12px 'DM Mono';color:var(--lime);padding-top:4px}.step h3{font:600 19px Manrope;margin:0 0 8px}.step p{font-size:13px;color:var(--muted);line-height:1.7;margin:0;max-width:500px}.about-band{border:1px solid var(--line);border-radius:22px;padding:50px;background:radial-gradient(circle at 90% 20%,rgba(168,140,255,.13),transparent 35%),#11141b;display:flex;justify-content:space-between;align-items:center;gap:30px}.about-band h2{font:600 clamp(32px,4vw,48px)/1.08 Manrope;letter-spacing:-.06em;margin:15px 0 0;max-width:620px}.about-band p{color:var(--muted);font-size:14px;line-height:1.7;max-width:330px;margin:0}.contact{padding:105px 0 90px}.contact-box{border:1px solid rgba(199,243,107,.25);border-radius:24px;padding:70px 55px;text-align:center;background:radial-gradient(ellipse at 50% 100%,rgba(199,243,107,.09),transparent 60%),#101219}.contact-box h2{font:600 clamp(42px,6vw,72px)/1 Manrope;letter-spacing:-.07em;margin:20px auto;max-width:780px}.contact-box p{color:var(--muted);max-width:480px;margin:0 auto 30px;line-height:1.7}.contact-links{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}.footer{border-top:1px solid var(--line);padding:27px 0 35px;display:flex;justify-content:space-between;align-items:center;color:#777d89;font:10px 'DM Mono';letter-spacing:1px;text-transform:uppercase}.footer-links{display:flex;gap:22px}.footer a:hover{color:var(--lime)}.reveal{opacity:1;transform:none}.reveal.motion-pending{opacity:0;transform:translateY(28px)}.reveal.motion-visible{opacity:1;transform:translateY(0);transition:opacity .75s cubic-bezier(.22,1,.36,1),transform .75s cubic-bezier(.22,1,.36,1)}.mobile-menu{display:none}
+@media(max-width:800px){.navlinks{display:none}.hero{padding:78px 0 55px}.hero-bottom{margin-top:65px}.visual{height:320px}.section{padding:80px 0}.section-head{display:block}.section-head p{margin-top:20px}.services{grid-template-columns:1fr}.service{min-height:245px}.work-grid{grid-template-columns:1fr}.work-card,.work-card:nth-child(2){height:300px}.process{grid-template-columns:1fr;gap:35px}.about-band{display:block;padding:34px}.about-band p{margin-top:20px}.contact-box{padding:55px 22px}.footer{gap:20px;align-items:flex-start;flex-direction:column}}
+@media(max-width:480px){.wrap{width:calc(100% - 34px)}.nav{height:70px}.nav-cta{padding:10px 13px}.brand{font-size:19px}h1{font-size:55px}.hero-copy{font-size:15px}.hero-bottom{font-size:9px;gap:15px;align-items:flex-start;flex-direction:column}.visual{height:260px}.float-card{right:13px;top:13px;width:160px;padding:13px}.float-card b{font-size:21px}.visual-label{left:18px;bottom:18px}.section-head h2{font-size:42px}.contact-box h2{font-size:43px}}
+</style>
+</head>
+<body>
+<div class="noise"></div>
+<header class="nav wrap">
+  <a class="brand" href="#top"><span class="brand-mark">✳</span> FORMA<span style="color:var(--lime)">.</span></a>
+  <nav class="navlinks"><a href="#services">Services</a><a href="#work">Selected work</a><a href="#process">Our process</a><a href="#about">About</a></nav>
+  <a class="nav-cta" href="#contact">Let's talk <span>↗</span></a>
+</header>
+<main id="top">
+<section class="hero wrap">
+  <div class="eyebrow reveal">Independent digital studio · Available worldwide</div>
+  <h1 class="reveal">We turn bold ideas<br>into <span class="accent">digital reality.</span></h1>
+  <p class="hero-copy reveal">We design and build websites, apps, and visual identities that help ambitious businesses stand out, connect, and grow.</p>
+  <div class="hero-actions reveal"><a class="btn btn-primary" href="#contact">Start a project <span>↗</span></a><a class="btn" href="#services">Explore what we do <span>↓</span></a></div>
+  <div class="hero-bottom reveal"><span><strong>Strategy</strong> / Design / Development</span><span>Built for the next version of your business</span><span>01 — 03</span></div>
+  <div class="visual reveal">
+    <img src="https://images.unsplash.com/photo-1558655146-d09347e92766?auto=format&fit=crop&w=1800&q=85" alt="Abstract creative design workspace">
+    <div class="float-card"><small>THE DIGITAL EDGE</small><b>Ideas → Impact</b><em>Thoughtful by design ↗</em></div>
+    <div class="visual-label">CREATIVE THINKING. <span>PRECISE EXECUTION.</span></div>
+  </div>
+</section>
+<section class="section wrap" id="services">
+  <div class="section-head reveal"><div><div class="eyebrow">What we do</div><h2>Everything you need<br>to move <span style="color:var(--lime)">forward.</span></h2></div><p>From the first sketch to the final launch, we bring the right mix of creativity, technology, and care to every project.</p></div>
+  <div class="services">
+    <article class="service reveal"><span class="service-no">01 / DIGITAL</span><span class="arrow">↗</span><div class="service-icon">⌘</div><h3>Website development</h3><p>Fast, responsive, conversion-focused websites that make your brand impossible to ignore.</p></article>
+    <article class="service reveal"><span class="service-no">02 / PRODUCT</span><span class="arrow">↗</span><div class="service-icon">◈</div><h3>App development</h3><p>Intuitive web and mobile applications, built around real people and real business goals.</p></article>
+    <article class="service reveal"><span class="service-no">03 / VISUAL</span><span class="arrow">↗</span><div class="service-icon">✳</div><h3>Graphic design</h3><p>Distinctive visual identities and creative assets that give your brand a consistent voice.</p></article>
+  </div>
+</section>
+<section class="section wrap" id="work">
+  <div class="section-head reveal"><div><div class="eyebrow">A glimpse of our world</div><h2>Good work speaks<br>for <span style="color:var(--purple)">itself.</span></h2></div><p>A few visual directions to show the kind of thoughtful, polished digital experiences we love creating.</p></div>
+  <div class="work-grid">
+    <article class="work-card reveal"><img src="https://images.unsplash.com/photo-1559028012-481c04fa702d?auto=format&fit=crop&w=1200&q=85" alt="Modern website design concept"><div class="work-meta"><small>WEB DESIGN / CONCEPT</small><h3>Digital experiences</h3></div></article>
+    <article class="work-card reveal"><img src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?auto=format&fit=crop&w=1000&q=85" alt="Creative branding and graphic design"><div class="work-meta"><small>BRANDING / VISUALS</small><h3>Visual identities</h3></div></article>
+  </div>
+</section>
+<section class="section wrap" id="process">
+  <div class="process">
+    <div class="process-intro reveal"><div class="eyebrow">How we work</div><h2>Clear process.<br><span style="color:var(--lime)">Great outcomes.</span></h2><p>No unnecessary complexity. Just open communication, considered decisions, and a shared focus on making something great.</p></div>
+    <div class="steps">
+      <div class="step reveal"><div class="step-no">01</div><div><h3>Discover</h3><p>We learn about your business, audience, goals, and what success should look like.</p></div></div>
+      <div class="step reveal"><div class="step-no">02</div><div><h3>Plan & design</h3><p>We shape the direction, map the experience, and turn ideas into a clear design.</p></div></div>
+      <div class="step reveal"><div class="step-no">03</div><div><h3>Build</h3><p>We bring the approved design to life with thoughtful development and careful detail.</p></div></div>
+      <div class="step reveal"><div class="step-no">04</div><div><h3>Launch & grow</h3><p>We test, refine, and launch — with support to help your digital presence keep moving.</p></div></div>
+    </div>
+  </div>
+</section>
+<section class="wrap section" id="about">
+  <div class="about-band reveal"><div><div class="eyebrow">Small team. Big-picture thinking.</div><h2>Your next great digital chapter starts with a conversation.</h2></div><p>We partner with founders, growing teams, and established businesses around the world. Wherever you're based, let's make something meaningful.</p></div>
+</section>
+<section class="contact wrap" id="contact">
+  <div class="contact-box reveal"><div class="eyebrow" style="justify-content:center">Have a project in mind?</div><h2>Let's make it <span style="color:var(--lime)">happen.</span></h2><p>Tell us what you're building. We'll talk through your goals, explore the possibilities, and put together a custom quote.</p><div class="contact-links"><a class="btn btn-primary" href="mailto:hello@yourstudio.com?subject=Let's%20start%20a%20project">Email us <span>↗</span></a><a class="btn" href="https://wa.me/000000000000" target="_blank" rel="noreferrer">WhatsApp <span>↗</span></a></div></div>
+</section>
+</main>
+<footer class="footer wrap"><span>© 2026 FORMA STUDIO. ALL RIGHTS RESERVED.</span><div class="footer-links"><a href="#top">Back to top ↑</a><a href="mailto:hello@yourstudio.com">Email ↗</a></div><span>MADE TO MOVE YOU FORWARD.</span></footer>
+<script type="module">
+import { animate } from 'https://esm.sh/framer-motion@11.11.17';
+
+const items = [...document.querySelectorAll('.reveal')];
+
+// Content remains visible if the animation library or network is unavailable.
+if (items.length && typeof animate === 'function') {
+  const observer = new IntersectionObserver((entries, obs) => {
+    entries.forEach((entry) => {
+      if (!entry.isIntersecting) return;
+      const el = entry.target;
+      el.classList.remove('motion-pending');
+      el.classList.add('motion-visible');
+      animate(el, { opacity: [0, 1], y: [28, 0] }, {
+        duration: 0.75,
+        ease: [0.22, 1, 0.36, 1]
+      });
+      obs.unobserve(el);
+    });
+  }, { threshold: 0.12 });
+
+  items.forEach((el, index) => {
+    el.classList.add('motion-pending');
+    el.style.transitionDelay = `${(index % 4) * 70}ms`;
+    observer.observe(el);
+  });
+}
+</script>
+</body>
+</html>
